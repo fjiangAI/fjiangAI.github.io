@@ -33,11 +33,14 @@ Here are some [personal guidelines](https://blog.csdn.net/qq_35082030/category_1
 
 
 # [✨ **Latest News**]
+
+[12/01/26] 🎉🎉🎉 We have one paper accepted by AAAI.
+
 [07/01/26] 🎉🎉🎉 We achieve the Top1 of NLPCC 2026 Share Task 10 Track 1: Claim-level faithfulness to experimental results.
 
 [04/07/26] 🎉🎉🎉 We have three papers accepted by the ACL.
 
-[04/02/26] 🎉🎉🎉 We have one paper accepted by the SIGIR.
+[04/02/26] 🎉🎉🎉 We have one paper accepted by SIGIR.
 
 [01/26/26] 🎉🎉🎉 We have one paper accepted by the [ICLR](https://openreview.net/forum?id=5RcoUe1tA1).
 
@@ -63,7 +66,7 @@ Here are some [personal guidelines](https://blog.csdn.net/qq_35082030/category_1
 
 [10/18/24] We released our HNDC, A fine-grained AI-generated text detector, and its [technique report](https://arxiv.org/pdf/2410.14259). 
 
-[09/20/24] 🎉🎉🎉 We have two papers accepted by the EMNLP.
+[09/20/24] 🎉🎉🎉 We have two papers accepted by EMNLP.
 
 [09/20/24] We released our FLR, A reward model taking follow-up likelihood as the reward signals and its [technique report](https://arxiv.org/pdf/2409.13948). 
 
@@ -95,7 +98,7 @@ Here are some [personal guidelines](https://blog.csdn.net/qq_35082030/category_1
 
 [11/16/23] We released our [SDAK](https://github.com/FreedomIntelligence/SDAK), a self-diagnostic atomic knowledge benchmark for popular Chinese medical foundation models, and its [technique report](https://arxiv.org/abs/2310.11722).
 
-[10/06/23] 🎉🎉🎉 We have three papers accepted by the EMNLP.
+[10/06/23] 🎉🎉🎉 We have three papers accepted by EMNLP.
 
 [08/23/23] We released our [PlatoLM](https://github.com/FreedomIntelligence/ReaLM), a user-simulator-based LLM, and its [technique report](https://arxiv.org/abs/2308.11534v1).
 
@@ -105,7 +108,7 @@ Here are some [personal guidelines](https://blog.csdn.net/qq_35082030/category_1
 
 [06/26/23] We released our [GrammarGPT](https://github.com/FreedomIntelligence/GrammarGPT) and its [technique report](https://arxiv.org/abs/2307.13923).
 
-[06/09/23] 🎉🎉🎉 We built the GrammarGPT and got the Third Prize in [NLPCC2023 Shared Task 1:  Chinese Grammatical Error Correction](https://github.com/masr2000/NaCGEC).
+[06/09/23] 🎉🎉🎉 We built GrammarGPT and got the Third Prize in [NLPCC2023 Shared Task 1:  Chinese Grammatical Error Correction](https://github.com/masr2000/NaCGEC).
 
 [05/26/23] We released our Medical LLM: [HuatuoGPT](https://github.com/FreedomIntelligence/HuatuoGPT) and its [technique report](https://arxiv.org/abs/2305.15075).
 
@@ -114,6 +117,8 @@ Here are some [personal guidelines](https://blog.csdn.net/qq_35082030/category_1
 [01/13/23] 🎉🎉🎉 We got the First Prize in the summarization track of [CAIL 2022](http://cail.cipsc.org.cn/task_summit.html?raceID=4&cail_tag=2022).
 
 # [📚 **Representative Work**]
+
+Jiahao Zhang, Yongzhi Tong, Zelin Fu, Pengde Zhao, Yanmei Jiang, **Feng Jiang***, LUNAR: Benchmarking Personalized Large Language Models on Universal User Behavior Logs. AAAI 2027. (**CCF-A**)
 
 **Feng Jiang**, Zhiyu Lin, Yiyang Liu, Liumeng Xue, Fan Bu, Yuhao Du, Xiangying Chen, Benyou Wang, Haizhou Li: S2S-Arena: Evaluating Paralinguistic Instruction Following in Speech-to-Speech Models. ACL 2026. (**CCF-A**)
 
