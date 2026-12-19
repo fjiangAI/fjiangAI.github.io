@@ -3,7 +3,7 @@
   venue: "AAAI"
   accepted: true
   title: "LUNAR: Benchmarking Personalized Large Language Models on Universal User Behavior Logs"
-  authors: "Jiahao Zhang, Yongzhi Tong, Zelin Fu, Pengde Zhao, Yanmei Jiang, Feng Jiang*"
+  authors: "Jiahao Zhang, Yongzhi Tong*, Zelin Fu, Pengde Zhao, Yanmei Jiang, Feng Jiang*, Min Yang"
   url: "https://arxiv.org/abs/2608.05246"
   featured: true
 
