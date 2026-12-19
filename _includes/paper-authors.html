@@ -1,0 +1,5 @@
+{%- capture bold_en -%}<strong>{{ person.name.en | escape }}</strong>{%- endcapture -%}
+{%- capture bold_zh -%}<strong>{{ person.name.zh | escape }}</strong>{%- endcapture -%}
+{%- assign name_en = person.name.en | escape -%}
+{%- assign name_zh = person.name.zh | escape -%}
+{{- item.authors | escape | replace: name_en, bold_en | replace: name_zh, bold_zh -}}

@@ -7,10 +7,8 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Feng Jiang / Personal Homepage"
+title                    : "Personal Homepage"
 title_separator          : "-"
-name                     : &name "Feng Jiang"
-description              : &description "Associate Professor · PhD & Master’s Supervisor · Shenzhen University of Advanced Technology"
 url                      : https://fjiangAI.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "fjiangAI/fjiangAI.github.io"
@@ -78,44 +76,7 @@ analytics:
     tracking_id          :
 
 
-# Site Author
-author:
-  name             : "Feng Jiang"
-  avatar           : "feng-jiang.jpg"
-  bio              : "Associate Professor · PhD & Master’s Supervisor · Shenzhen University of Advanced Technology"
-  location         : "Shenzhen, China"
-  employer         :
-  pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  googlescholar    : "https://scholar.google.com/citations?user=zrxpiWYAAAAJ&hl=zh-CN"
-  email            : jiangfeng@suat-sz.edu.cn
-  researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
-  uri              :
-  bitbucket        :
-  codepen          :
-  dribbble         :
-  flickr           :
-  facebook         :
-  foursquare       :
-  github           : "fjiangAI"
-  google_plus      :
-  keybase          :
-  instagram        :
-  impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
-  lastfm           :
-  linkedin         :
-  orcid            : #"http://orcid.org/yourorcidurl"
-  pinterest        :
-  soundcloud       :
-  stackoverflow    : # http://stackoverflow.com/users/123456/username
-  steam            :
-  tumblr           :
-  twitter          : #"replacethistwitterhandle"
-  vine             :
-  weibo            :
-  xing             :
-  youtube          :
-  wikipedia        :
-
+# Personal details live in _data/profile.yml.
 
 # Reading Files
 include:

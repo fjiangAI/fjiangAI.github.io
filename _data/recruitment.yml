@@ -1,0 +1,10 @@
+# 招生卡片的邮件主题、按钮和正文。每个短横线代表一个段落。
+subject: Research opportunities at SUAT
+button:
+  zh: 邮件联系
+  en: Email me
+paragraphs:
+- zh: "欢迎有意攻读博士、硕士学位的同学（含推免生），以及博士后、研究助理和访问学生来信交流。"
+  en: "I welcome inquiries from prospective PhD and master’s students (including 推免 applicants), postdocs, research assistants and visiting students."
+- zh: "来信时可以聊聊你想解决的研究问题，以及你做过的相关工作。"
+  en: "Tell me about a question you’d like to explore and any related work you’ve done."

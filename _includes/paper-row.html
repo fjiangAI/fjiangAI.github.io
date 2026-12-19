@@ -1,8 +1,8 @@
 <article class="paper">
-  <div class="venue">{{ item.venue | escape }}{% if page.section == 'home' %} {{ item.year }}{% endif %}{% if item.accepted %} · {% if zh %}已录用{% else %}Accepted{% endif %}{% endif %}</div>
+  <div class="venue">{{ item.venue | escape }}{% if page.section == 'home' %} {{ item.year }}{% endif %}{% if item.accepted %} · {{ ui.accepted | escape }}{% endif %}</div>
   <div>
     <h3>{% if item.url %}<a href="{{ item.url | escape }}">{{ item.title | escape }} <span aria-hidden="true">↗</span></a>{% else %}{{ item.title | escape }}{% endif %}</h3>
-    {% if page.section == 'papers' %}<p>{{ item.authors | escape | replace: 'Feng Jiang', '<strong>Feng Jiang</strong>' | replace: '蒋峰', '<strong>蒋峰</strong>' }}</p>{% endif %}
-    {% if item.code %}<a class="code" href="{{ item.code }}" aria-label="GitHub · {{ item.title | escape }}">{% if zh %}项目代码{% else %}Code{% endif %} ↗</a>{% endif %}
+    {% if page.section == 'papers' %}<p>{% include paper-authors.html %}</p>{% endif %}
+    {% if item.code %}<a class="code" href="{{ item.code | escape }}" aria-label="GitHub · {{ item.title | escape }}">{{ ui.code | escape }} ↗</a>{% endif %}
   </div>
 </article>

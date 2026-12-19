@@ -1,6 +1,5 @@
 ---
 layout: academic
-title: "Feng Jiang · Curriculum Vitae"
 permalink: /cv/
 lang: en
 section: cv

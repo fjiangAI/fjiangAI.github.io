@@ -1,0 +1,90 @@
+name: Build CV
+'on':
+  pull_request:
+    branches: [master]
+  push:
+    branches: [master]
+    paths-ignore:
+      - 'assets/Curriculum_Vitae.pdf'
+      - 'README.md'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Check bilingual data
+        run: ruby _scripts/check-data.rb
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - name: Install print tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y fonts-noto-cjk fonts-liberation poppler-utils
+          npm install --prefix "$RUNNER_TEMP/cv-tools" --ignore-scripts --no-audit --no-fund playwright-core@1.62.1
+      - name: Print English CV and check extracted text
+        run: |
+          export NODE_PATH="$RUNNER_TEMP/cv-tools/node_modules"
+          node _scripts/render-cv.cjs _site "$RUNNER_TEMP/Curriculum_Vitae.pdf"
+          pdfinfo "$RUNNER_TEMP/Curriculum_Vitae.pdf"
+          pdftotext "$RUNNER_TEMP/Curriculum_Vitae.pdf" "$RUNNER_TEMP/cv.txt"
+          test "$(wc -c < "$RUNNER_TEMP/cv.txt")" -gt 300
+      - uses: actions/upload-artifact@v7
+        with:
+          name: English-CV
+          path: ${{ runner.temp }}/Curriculum_Vitae.pdf
+          if-no-files-found: error
+          retention-days: 14
+
+  publish:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+    needs: render
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pages: write
+    concurrency:
+      group: publish-english-cv
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: master
+          fetch-depth: 0
+      - uses: actions/download-artifact@v8
+        with:
+          name: English-CV
+          path: ${{ runner.temp }}/cv
+      - name: Commit only a current PDF and refresh branch-based Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          target=assets/Curriculum_Vitae.pdf
+          # A newer content revision has its own render. Never replace it with an old one.
+          if ! git diff --quiet "$GITHUB_SHA" HEAD -- . ':!README.md' ":!$target"; then
+            echo "Newer content found, skipping this PDF."
+            exit 0
+          fi
+          cp "$RUNNER_TEMP/cv/Curriculum_Vitae.pdf" "$target"
+          git add -- "$target"
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh English CV from site data'
+            git push origin HEAD:master
+          elif [ "$GITHUB_EVENT_NAME" != workflow_dispatch ]; then
+            exit 0
+          fi
+          # A GITHUB_TOKEN push alone does not trigger a Pages build.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

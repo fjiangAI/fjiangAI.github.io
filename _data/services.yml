@@ -1,0 +1,7 @@
+# committees 在首页和简历共享，reviewing 只在简历显示。可用 Markdown 链接。
+committees:
+  zh: "中国计算机学会（CCF）自然语言处理专业委员会执行委员、语音对话与听觉专业委员会（TCSDAP）委员。"
+  en: "I serve on the executive committee of CCF NLP and am a member of the CCF Technical Committee on Speech Dialogue and Auditory Processing (TCSDAP)."
+reviewing:
+  zh: "担任 ACL Rolling Review 领域主席及高级领域主席、IJCNLP-AACL 2025 和 COLING 2027 高级领域主席，以及 [EMNLP 2023](https://2023.emnlp.org/organization/) 虚拟基础设施主席。曾为 NeurIPS、ICLR、ICML、AAAI 等会议审稿。"
+  en: "Area Chair and Senior Area Chair for ACL Rolling Review. Senior Area Chair for IJCNLP-AACL 2025 and COLING 2027. Virtual Infrastructure Chair for [EMNLP 2023](https://2023.emnlp.org/organization/). Reviewer for NeurIPS, ICLR, ICML and AAAI."

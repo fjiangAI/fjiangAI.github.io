@@ -1,0 +1,31 @@
+- date:
+    zh: "2026.05 至今"
+    en: "May 2026 – Present"
+  current: true  # 自动引用 profile.yml 的当前职称和单位
+
+- date:
+    zh: "2025.02 – 2026.04"
+    en: "Feb 2025 – Apr 2026"
+  role:
+    zh: 副研究员
+    en: Associate Research Fellow
+  zh: "深圳理工大学人工智能研究院"
+  en: "Artificial Intelligence Research Institute, SUAT"
+
+- date:
+    zh: "2022.10 – 2025.02"
+    en: "Oct 2022 – Feb 2025"
+  role:
+    zh: 博士后
+    en: Postdoctoral Fellow
+  zh: "香港中文大学（深圳）数据科学学院，合作导师为李海洲教授、王本友教授。"
+  en: "School of Data Science, The Chinese University of Hong Kong, Shenzhen. Worked with Prof. Haizhou Li and Prof. Benyou Wang."
+
+- date:
+    zh: "2018 年夏"
+    en: "Summer 2018"
+  role:
+    zh: 算法工程师实习生
+    en: Algorithm Engineering Intern
+  zh: "微软，研究对话行为建模与对话流程控制。"
+  en: "Microsoft. Developed a dialogue management prototype using dialogue acts and beliefs."

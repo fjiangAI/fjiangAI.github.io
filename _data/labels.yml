@@ -1,0 +1,73 @@
+# 界面文字。只改冒号右边，两个语言区使用相同的键。
+zh:
+  skip: 跳至正文
+  nav: 主导航
+  home: 首页
+  research: 研究
+  papers: 论文
+  cv: 简历
+  cv_title: 个人简历
+  join: 招生
+  language: English
+  top: 返回顶部
+  cv_link: 个人简历
+  news: 近期动态
+  archive: 往期动态
+  recruitment: 加入我们
+  topics: 研究方向
+  selected: 代表论文
+  more: 更多论文
+  background: 学术经历
+  full_cv: 完整简历
+  resources: 给学生的资源
+  download: 英文简历 PDF
+  faculty: 学校主页
+  experience: 工作经历
+  education: 教育经历
+  grants: 主持项目
+  grant_role: ""
+  services: 学术服务
+  awards: 荣誉与竞赛
+  teaching: 教学
+  publications: 学术论文
+  see_also: 下列为部分论文，更多成果见
+  legend: "* 通讯作者　# 共同第一作者"
+  browse: 按年份浏览
+  accepted: 已录用
+  code: 项目代码
+en:
+  skip: Skip to content
+  nav: Main
+  home: Home
+  research: Research
+  papers: Publications
+  cv: CV
+  cv_title: Curriculum Vitae
+  join: Join Us
+  language: 中文
+  top: Back to top
+  cv_link: CV
+  news: Latest News
+  archive: Earlier news
+  recruitment: Join Our Group
+  topics: Research
+  selected: Selected Publications
+  more: More papers
+  background: Background
+  full_cv: Curriculum vitae
+  resources: For Students
+  download: Download CV (PDF)
+  faculty: Faculty profile
+  experience: Appointments
+  education: Education
+  grants: Research Grants
+  grant_role: Principal Investigator
+  services: Professional Service
+  awards: Honors & Competitions
+  teaching: Teaching
+  publications: Publications
+  see_also: For a broader list, see
+  legend: "* Corresponding author   # Equal contribution"
+  browse: Browse by year
+  accepted: Accepted
+  code: Code
