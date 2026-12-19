@@ -1,0 +1,18 @@
+{% assign entries = site.data[include.key] %}
+{% if entries.size > 0 %}
+<section>
+  <h2>{{ ui[include.key] | escape }}{% if include.key == 'grants' and ui.grant_role != empty %} <span>{{ ui.grant_role | escape }}</span>{% endif %}</h2>
+  <dl>
+    {% for row in entries %}
+    <dt>{% if row.year %}{{ row.year }}{% else %}{{ row.date[lang] | escape }}{% endif %}</dt>
+    <dd>
+      {% if row.current %}
+        <strong>{{ person.position[lang] | escape }}</strong>{% if lang == 'zh' %}，{{ person.university.zh | escape }}{{ person.institute.zh | escape }}{% else %}, {{ person.institute.en | escape }}, {{ person.university.en | escape }} ({{ person.short_name | escape }}){% endif %}
+      {% else %}
+        {% if row.role %}<strong>{{ row.role[lang] | escape }}</strong>{% if lang == 'zh' %}，{% else %}, {% endif %}{% endif %}{{ row[lang] | escape }}
+      {% endif %}
+    </dd>
+    {% endfor %}
+  </dl>
+</section>
+{% endif %}

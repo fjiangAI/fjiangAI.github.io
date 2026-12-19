@@ -1,95 +1,35 @@
-{% assign zh = false %}{% assign home = '/' | relative_url %}
-{% if page.lang == 'zh' %}{% assign zh = true %}{% assign home = '/zh/' | relative_url %}{% endif %}
+{% include academic-context.html %}
 <div class="wrap inner cv">
   <div class="line">
-    <h1>{% if zh %}蒋峰 <span>Feng Jiang</span>{% else %}Feng Jiang <span lang="zh">蒋峰</span>{% endif %}</h1>
-    <a class="cta" href="{{ '/assets/Curriculum_Vitae.pdf' | relative_url }}" download>{% if zh %}英文简历 PDF{% else %}Download CV (PDF){% endif %} ↓</a>
+    <h1>{% include profile-name.html %}</h1>
+    <a class="cta" href="{{ '/assets/Curriculum_Vitae.pdf' | relative_url }}" download>{{ ui.download | escape }} ↓</a>
   </div>
-  <p class="role">{% if zh %}深圳理工大学人工智能研究院 · 特聘副教授、博士生导师、硕士生导师{% else %}Associate Professor · PhD &amp; Master’s Supervisor · Shenzhen University of Advanced Technology{% endif %}</p>
-  <p class="links"><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a><a href="https://fjiangai.github.io/">fjiangai.github.io</a><a href="https://airi.suat-sz.edu.cn/info/1134/1376.htm">{% if zh %}学校主页{% else %}Faculty profile{% endif %} ↗</a></p>
-  {% if zh %}
+  <p class="role">{% if lang == 'zh' %}{{ person.university.zh | escape }}{{ person.institute.zh | escape }} · {{ person.position.zh | escape }}、{{ person.supervisor.zh | escape }}{% else %}{{ person.position.en | escape }} · {{ person.supervisor.en | escape }} · {{ person.university.en | escape }}{% endif %}</p>
+  {% assign homepage = '/' | absolute_url %}
+  <p class="links"><a href="mailto:{{ person.email | escape }}">{{ person.email | escape }}</a><a href="{{ homepage }}">{{ homepage | remove: 'https://' | remove: 'http://' | remove: '/' }}</a><a href="{{ person.faculty | escape }}">{{ ui.faculty | escape }} ↗</a></p>
+  {% include cv-timeline.html key="experience" %}
+  {% include cv-timeline.html key="education" %}
+  {% include cv-timeline.html key="grants" %}
   <section>
-    <h2>工作经历</h2>
-    <dl>
-      <dt>2026.05 至今</dt><dd><strong>特聘副教授</strong>，深圳理工大学人工智能研究院</dd>
-      <dt>2025.02 – 2026.04</dt><dd><strong>副研究员</strong>，深圳理工大学人工智能研究院</dd>
-      <dt>2022.10 – 2025.02</dt><dd><strong>博士后</strong>，香港中文大学（深圳）数据科学学院，合作导师为李海洲教授、王本友教授。</dd>
-      <dt>2018 年夏</dt><dd><strong>算法工程师实习生</strong>，微软，研究对话行为建模与对话流程控制。</dd>
-    </dl>
-  </section>
-  <section>
-    <h2>教育经历</h2>
-    <dl>
-      <dt>2019.06 – 2022.08</dt><dd>苏州大学，计算机科学与技术，博士</dd>
-      <dt>2016.09 – 2019.06</dt><dd>苏州大学，计算机科学与技术，硕士</dd>
-      <dt>2012.09 – 2016.06</dt><dd>江苏科技大学，计算机科学与技术，学士</dd>
-    </dl>
-  </section>
-  <section>
-    <h2>主持项目</h2>
-    <dl>
-      <dt>2026.06 – 2028.05</dt><dd>面向副语言认知空间的跨模态建模与交互优化关键机制研究，南京大学计算机软件新技术全国重点实验室开放课题</dd>
-      <dt>2025.12 – 2026.12</dt><dd>基于全域行为数据的个性化大模型研究，CCF-蚂蚁科研基金</dd>
-      <dt>2024.07 – 2025.06</dt><dd>面向多轮对话的篇章感知的 LLM 增强方法研究，深圳市大数据研究院创新基金</dd>
-    </dl>
-  </section>
-  {% else %}
-  <section>
-    <h2>Appointments</h2>
-    <dl>
-      <dt>May 2026 – Present</dt><dd><strong>Associate Professor</strong>, Artificial Intelligence Research Institute, Shenzhen University of Advanced Technology (SUAT)</dd>
-      <dt>Feb 2025 – Apr 2026</dt><dd><strong>Associate Research Fellow</strong>, Artificial Intelligence Research Institute, SUAT</dd>
-      <dt>Oct 2022 – Feb 2025</dt><dd><strong>Postdoctoral Fellow</strong>, School of Data Science, The Chinese University of Hong Kong, Shenzhen. Worked with Prof. Haizhou Li and Prof. Benyou Wang.</dd>
-      <dt>Summer 2018</dt><dd><strong>Algorithm Engineering Intern</strong>, Microsoft. Developed a dialogue management prototype using dialogue acts and beliefs.</dd>
-    </dl>
-  </section>
-  <section>
-    <h2>Education</h2>
-    <dl>
-      <dt>Jun 2019 – Aug 2022</dt><dd>PhD in Computer Science and Technology, Soochow University</dd>
-      <dt>Sep 2016 – Jun 2019</dt><dd>MS in Computer Science and Technology, Soochow University</dd>
-      <dt>Sep 2012 – Jun 2016</dt><dd>BS in Computer Science and Technology, Jiangsu University of Science and Technology</dd>
-    </dl>
-  </section>
-  <section>
-    <h2>Research Grants <span>Principal Investigator</span></h2>
-    <dl>
-      <dt>Jun 2026 – May 2028</dt><dd>Cross-modal modeling of paralinguistic cues for human–AI interaction. State Key Laboratory for Novel Software Technology, Nanjing University.</dd>
-      <dt>Dec 2025 – Dec 2026</dt><dd>Personalizing language models with cross-domain behavioral data. CCF–Ant Research Fund.</dd>
-      <dt>Jul 2024 – Jun 2025</dt><dd>Discourse-aware language models for multi-turn dialogue. Shenzhen Research Institute of Big Data Innovation Fund.</dd>
-    </dl>
-  </section>
-  {% endif %}
-  <section>
-    <h2>{% if zh %}学术服务{% else %}Professional Service{% endif %}</h2>
+    <h2>{{ ui.services | escape }}</h2>
     {% include committees.html %}
-    {% if zh %}<p>担任 ACL Rolling Review 领域主席及高级领域主席、IJCNLP-AACL 2025 和 COLING 2027 高级领域主席，以及 <a href="https://2023.emnlp.org/organization/">EMNLP 2023</a> 虚拟基础设施主席。曾为 NeurIPS、ICLR、ICML、AAAI 等会议审稿。</p>
-    {% else %}<p>Area Chair and Senior Area Chair for ACL Rolling Review. Senior Area Chair for IJCNLP-AACL 2025 and COLING 2027. Virtual Infrastructure Chair for <a href="https://2023.emnlp.org/organization/">EMNLP 2023</a>. Reviewer for NeurIPS, ICLR, ICML and AAAI.</p>{% endif %}
+    {{ site.data.services.reviewing[lang] | markdownify }}
   </section>
   <section class="cv-papers">
-    <div class="line"><h2>{% if zh %}代表论文{% else %}Selected Publications{% endif %}</h2><a href="{{ home }}publications/">{% if zh %}更多论文{% else %}More papers{% endif %} →</a></div>
+    <div class="line"><h2>{{ ui.selected | escape }}</h2><a href="{{ home }}publications/">{{ ui.more | escape }} →</a></div>
     {% for item in site.data.papers %}{% if item.featured %}
     <article>
-      <h3>{% if item.url %}<a href="{{ item.url }}">{{ item.title | escape }}</a>{% else %}{{ item.title | escape }}{% endif %}</h3>
-      <p>{{ item.authors | escape | replace: 'Feng Jiang', '<strong>Feng Jiang</strong>' }} · <strong>{{ item.venue }} {{ item.year }}</strong>{% if item.accepted %} ({% if zh %}已录用{% else %}accepted{% endif %}){% endif %}</p>
+      <h3>{% if item.url %}<a href="{{ item.url | escape }}">{{ item.title | escape }}</a>{% else %}{{ item.title | escape }}{% endif %}</h3>
+      <p>{% include paper-authors.html %} · <strong>{{ item.venue | escape }} {{ item.year }}</strong>{% if item.accepted %} ({{ ui.accepted | downcase | escape }}){% endif %}</p>
     </article>
     {% endif %}{% endfor %}
-    <p class="legend">{% if zh %}* 通讯作者　# 共同第一作者{% else %}* Corresponding author &nbsp; # Equal contribution{% endif %}</p>
+    <p class="legend">{{ ui.legend | escape }}</p>
   </section>
+  {% include cv-timeline.html key="awards" %}
+  {% if site.data.teaching.size > 0 %}
   <section>
-    <h2>{% if zh %}荣誉与竞赛{% else %}Honors &amp; Competitions{% endif %}</h2>
-    <dl>
-      <dt>2026</dt><dd>{% if zh %}NLPCC 共享任务 10，面向实验结果的陈述级忠实性判定，第一名{% else %}First place, NLPCC Shared Task 10, Track 1, claim-level faithfulness to experimental results{% endif %}</dd>
-      <dt>2025</dt><dd>{% if zh %}DSTC-12 可控对话主题检测赛道，第二名{% else %}Second place, DSTC-12, controllable conversational theme detection{% endif %}</dd>
-      <dt>2024</dt><dd>{% if zh %}ICSR+InnoBiz 社交机器人竞赛，第二名{% else %}Second place, ICSR+InnoBiz GRASS Social Robotic Competition{% endif %}</dd>
-      <dt>2023</dt><dd>{% if zh %}NLPCC 中文语法纠错赛道，第三名{% else %}Third place, NLPCC Chinese Grammatical Error Correction shared task{% endif %}</dd>
-      <dt>2022</dt><dd>{% if zh %}NLPCC 最佳学生论文奖，CAIL 涉法舆情摘要赛道第一名{% else %}Best Student Paper, NLPCC. First place, CAIL legal news summarization track.{% endif %}</dd>
-      <dt>2018</dt><dd>{% if zh %}COLING 最佳论文荣誉提名{% else %}Best Paper Honorable Mention, COLING{% endif %}</dd>
-    </dl>
+    <h2>{{ ui.teaching | escape }}</h2>
+    {% for entry in site.data.teaching %}<p>{{ entry[lang] | escape }}</p>{% endfor %}
   </section>
-  <section>
-    <h2>{% if zh %}教学{% else %}Teaching{% endif %}</h2>
-    {% if zh %}<p>操作系统（2019）和 Python 程序设计实验（2017）助教。主讲 CSDN 大模型实战应用系列课程。</p>
-    {% else %}<p>Teaching assistant for Operating Systems (2019) and Python Programming Lab (2017). Instructor for the CSDN course Practical Applications of Large-Scale Language Models.</p>{% endif %}
-  </section>
+  {% endif %}
 </div>

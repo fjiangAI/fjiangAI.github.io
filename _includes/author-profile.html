@@ -1,22 +1,28 @@
 {% include base_path %}
 
 {% if page.author and site.data.authors[page.author] %}
-  {% assign author = site.data.authors[page.author] %}{% else %}{% assign author = site.author %}
+  {% assign author = site.data.authors[page.author] %}
+  {% assign display_name = author.name %}
+  {% assign byline = author.bio %}
+{% else %}
+  {% assign author = site.data.profile %}
+  {% assign display_name = author.name.en %}
+  {% capture byline %}{{ author.position.en }} · {{ author.supervisor.en }} · {{ author.university.en }}{% endcapture %}
 {% endif %}
 
 <div itemscope itemtype="http://schema.org/Person">
 
   <div class="author__avatar">
     {% if author.avatar contains "://" %}
-    	<img src="{{ author.avatar }}" alt="{{ author.name }}">
+      <img src="{{ author.avatar }}" alt="{{ display_name | escape }}">
     {% else %}
-    	<img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}">
+      <img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ display_name | escape }}">
     {% endif %}
   </div>
 
   <div class="author__content">
-    <h3 class="author__name">{{ author.name }}</h3>
-    {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
+    <h3 class="author__name">{{ display_name | escape }}</h3>
+    {% if byline %}<p class="author__bio">{{ byline | escape }}</p>{% endif %}
   </div>
 
   <div class="author__urls-wrapper">

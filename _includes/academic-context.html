@@ -1,0 +1,9 @@
+{% assign lang = page.lang %}
+{% assign person = site.data.profile %}
+{% assign ui = site.data.labels[lang] %}
+{% assign home = '/' | relative_url %}
+{% assign other = 'zh' %}
+{% if lang == 'zh' %}
+  {% assign home = '/zh/' | relative_url %}
+  {% assign other = 'en' %}
+{% endif %}

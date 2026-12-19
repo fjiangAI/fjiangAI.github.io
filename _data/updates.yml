@@ -1,24 +1,25 @@
+# 新动态加在最上方。支持 [文字](网址) 和 **加粗**。
 - month: "2026-12"
-  en: '<a href="https://arxiv.org/abs/2608.05246">LUNAR</a>, our benchmark for personalized language models, was accepted at <strong>AAAI 2027</strong>.'
-  zh: '个性化大模型评测基准 <a href="https://arxiv.org/abs/2608.05246">LUNAR</a> 被 <strong>AAAI 2027</strong> 录用。'
+  en: '[LUNAR](https://arxiv.org/abs/2608.05246), our benchmark for personalized language models, was accepted at **AAAI 2027**.'
+  zh: '个性化大模型评测基准 [LUNAR](https://arxiv.org/abs/2608.05246) 被 **AAAI 2027** 录用。'
 - month: "2026-07"
-  en: 'Our team won <strong>first place</strong> in NLPCC 2026 Shared Task 10, Track 1, assessing whether scientific claims match experimental results.'
-  zh: '团队在 <strong>NLPCC 2026</strong> 共享任务 10 的赛道一“面向实验结果的陈述级忠实性判定”中获第一名。'
+  en: 'Our team won **first place** in NLPCC 2026 Shared Task 10, Track 1, assessing whether scientific claims match experimental results.'
+  zh: '团队在 **NLPCC 2026** 共享任务 10 的赛道一“面向实验结果的陈述级忠实性判定”中获第一名。'
 - month: "2026-05"
-  en: 'I became an <strong>Associate Professor</strong> at <a href="https://airi.suat-sz.edu.cn/info/1134/1376.htm">SUAT</a>.'
-  zh: '任<a href="https://airi.suat-sz.edu.cn/info/1134/1376.htm">深圳理工大学人工智能研究院</a><strong>特聘副教授</strong>。'
+  en: 'I became an **Associate Professor** at [SUAT](https://airi.suat-sz.edu.cn/info/1134/1376.htm).'
+  zh: '任[深圳理工大学人工智能研究院](https://airi.suat-sz.edu.cn/info/1134/1376.htm)**特聘副教授**。'
 - month: "2026-04"
-  en: '<strong>ACL 2026</strong> accepted <a href="https://aclanthology.org/2026.acl-long.1615/">S2S-Arena</a> and <a href="https://aclanthology.org/2026.acl-long.1619/">Reasoning While Asking</a>. <a href="https://aclanthology.org/2026.findings-acl.1386/">MeasHalu</a> appeared in Findings.'
-  zh: '<a href="https://aclanthology.org/2026.acl-long.1615/">S2S-Arena</a> 和 <a href="https://aclanthology.org/2026.acl-long.1619/">Reasoning While Asking</a> 获 <strong>ACL 2026</strong> 主会录用，<a href="https://aclanthology.org/2026.findings-acl.1386/">MeasHalu</a> 获 Findings 录用。'
+  en: '**ACL 2026** accepted [S2S-Arena](https://aclanthology.org/2026.acl-long.1615/) and [Reasoning While Asking](https://aclanthology.org/2026.acl-long.1619/). [MeasHalu](https://aclanthology.org/2026.findings-acl.1386/) appeared in Findings.'
+  zh: '[S2S-Arena](https://aclanthology.org/2026.acl-long.1615/) 和 [Reasoning While Asking](https://aclanthology.org/2026.acl-long.1619/) 获 **ACL 2026** 主会录用，[MeasHalu](https://aclanthology.org/2026.findings-acl.1386/) 获 Findings 录用。'
 - month: "2026-04"
-  en: 'SIGIR accepted <a href="https://github.com/SUAT-AIRI/GATHER">GATHER</a> for zero-shot cell-type annotation.'
-  zh: '零样本细胞类型注释研究 <a href="https://github.com/SUAT-AIRI/GATHER">GATHER</a> 获 SIGIR 录用。'
+  en: 'SIGIR accepted [GATHER](https://github.com/SUAT-AIRI/GATHER) for zero-shot cell-type annotation.'
+  zh: '零样本细胞类型注释研究 [GATHER](https://github.com/SUAT-AIRI/GATHER) 获 SIGIR 录用。'
 - month: "2026-01"
-  en: 'ICLR accepted <a href="https://openreview.net/forum?id=5RcoUe1tA1">SC-Arena</a>, a benchmark for single-cell reasoning.'
-  zh: '单细胞推理评测基准 <a href="https://openreview.net/forum?id=5RcoUe1tA1">SC-Arena</a> 获 ICLR 录用。'
+  en: 'ICLR accepted [SC-Arena](https://openreview.net/forum?id=5RcoUe1tA1), a benchmark for single-cell reasoning.'
+  zh: '单细胞推理评测基准 [SC-Arena](https://openreview.net/forum?id=5RcoUe1tA1) 获 ICLR 录用。'
 - month: "2025-11"
-  en: 'AAAI accepted <a href="https://github.com/SUAT-AIRI/CATCH">CATCH</a>, our framework for controllable theme detection.'
-  zh: '可控主题检测框架 <a href="https://github.com/SUAT-AIRI/CATCH">CATCH</a> 获 AAAI 录用。'
+  en: 'AAAI accepted [CATCH](https://github.com/SUAT-AIRI/CATCH), our framework for controllable theme detection.'
+  zh: '可控主题检测框架 [CATCH](https://github.com/SUAT-AIRI/CATCH) 获 AAAI 录用。'
 - month: "2025-05"
   en: 'We placed second in the DSTC-12 controllable theme detection challenge.'
   zh: '团队获得 DSTC-12 可控对话主题检测赛道第二名。'
@@ -26,38 +27,38 @@
   en: 'I joined the Artificial Intelligence Research Institute at SUAT.'
   zh: '加入深圳理工大学人工智能研究院。'
 - month: "2025-01"
-  en: 'Our papers on <a href="https://aclanthology.org/2025.naacl-long.336/">data selection</a> and <a href="https://arxiv.org/abs/2410.14259">AI-generated text detection</a> were accepted at NAACL and The Web Conference.'
-  zh: '关于<a href="https://aclanthology.org/2025.naacl-long.336/">数据选择</a>和<a href="https://arxiv.org/abs/2410.14259">生成文本检测</a>的论文分别获 NAACL 和 The Web Conference 录用。'
+  en: 'Our papers on [data selection](https://aclanthology.org/2025.naacl-long.336/) and [AI-generated text detection](https://arxiv.org/abs/2410.14259) were accepted at NAACL and The Web Conference.'
+  zh: '关于[数据选择](https://aclanthology.org/2025.naacl-long.336/)和[生成文本检测](https://arxiv.org/abs/2410.14259)的论文分别获 NAACL 和 The Web Conference 录用。'
 - month: "2024-09"
-  en: 'We released <a href="https://arxiv.org/abs/2409.13948">FLR</a>, a reward model based on the likelihood of user follow-ups.'
-  zh: '发布基于用户后续回复概率的奖励模型 <a href="https://arxiv.org/abs/2409.13948">FLR</a>。'
+  en: 'We released [FLR](https://arxiv.org/abs/2409.13948), a reward model based on the likelihood of user follow-ups.'
+  zh: '发布基于用户后续回复概率的奖励模型 [FLR](https://arxiv.org/abs/2409.13948)。'
 - month: "2024-06"
-  en: 'We published a study of <a href="https://arxiv.org/abs/2402.10669">judgment bias in humans and language models</a>.'
-  zh: '发布关于<a href="https://arxiv.org/abs/2402.10669">人类与语言模型评判偏差</a>的研究。'
+  en: 'We published a study of [judgment bias in humans and language models](https://arxiv.org/abs/2402.10669).'
+  zh: '发布关于[人类与语言模型评判偏差](https://arxiv.org/abs/2402.10669)的研究。'
 - month: "2024-05"
-  en: 'We released <a href="https://arxiv.org/abs/2405.20215">TS-Align</a> and <a href="https://github.com/Jeff-Sue/URT">UMLF</a>.'
-  zh: '发布大模型对齐方法 <a href="https://arxiv.org/abs/2405.20215">TS-Align</a> 和对话篇章分析框架 <a href="https://github.com/Jeff-Sue/URT">UMLF</a>。'
+  en: 'We released [TS-Align](https://arxiv.org/abs/2405.20215) and [UMLF](https://github.com/Jeff-Sue/URT).'
+  zh: '发布大模型对齐方法 [TS-Align](https://arxiv.org/abs/2405.20215) 和对话篇章分析框架 [UMLF](https://github.com/Jeff-Sue/URT)。'
 - month: "2024-03"
-  en: 'We shared <a href="https://github.com/fjiangAI/CPTS">CPTS</a> and <a href="https://github.com/yxfanSuda/GPTforDDA">GPTforDDA</a> for discourse analysis.'
-  zh: '发布中文段落级话题结构语料库 <a href="https://github.com/fjiangAI/CPTS">CPTS</a> 和对话篇章分析研究 <a href="https://github.com/yxfanSuda/GPTforDDA">GPTforDDA</a>。'
+  en: 'We shared [CPTS](https://github.com/fjiangAI/CPTS) and [GPTforDDA](https://github.com/yxfanSuda/GPTforDDA) for discourse analysis.'
+  zh: '发布中文段落级话题结构语料库 [CPTS](https://github.com/fjiangAI/CPTS) 和对话篇章分析研究 [GPTforDDA](https://github.com/yxfanSuda/GPTforDDA)。'
 - month: "2024-01"
-  en: 'We released <a href="https://github.com/fjiangAI/MMAPIS">MMAPIS</a> to help readers interpret academic papers.'
-  zh: '发布多模态学术论文解读系统 <a href="https://github.com/fjiangAI/MMAPIS">MMAPIS</a>。'
+  en: 'We released [MMAPIS](https://github.com/fjiangAI/MMAPIS) to help readers interpret academic papers.'
+  zh: '发布多模态学术论文解读系统 [MMAPIS](https://github.com/fjiangAI/MMAPIS)。'
 - month: "2023-11"
-  en: 'We released <a href="https://github.com/FreedomIntelligence/HuatuoGPT-II">HuatuoGPT-II</a> and <a href="https://github.com/FreedomIntelligence/SDAK">SDAK</a>.'
-  zh: '发布医疗大模型 <a href="https://github.com/FreedomIntelligence/HuatuoGPT-II">HuatuoGPT-II</a> 和评测基准 <a href="https://github.com/FreedomIntelligence/SDAK">SDAK</a>。'
+  en: 'We released [HuatuoGPT-II](https://github.com/FreedomIntelligence/HuatuoGPT-II) and [SDAK](https://github.com/FreedomIntelligence/SDAK).'
+  zh: '发布医疗大模型 [HuatuoGPT-II](https://github.com/FreedomIntelligence/HuatuoGPT-II) 和评测基准 [SDAK](https://github.com/FreedomIntelligence/SDAK)。'
 - month: "2023-08"
-  en: 'We introduced <a href="https://github.com/FreedomIntelligence/ReaLM">PlatoLM</a> and the Chinese medical benchmark <a href="https://github.com/FreedomIntelligence/CMB">CMB</a>.'
-  zh: '发布 <a href="https://github.com/FreedomIntelligence/ReaLM">PlatoLM</a> 和中文医学评测基准 <a href="https://github.com/FreedomIntelligence/CMB">CMB</a>。'
+  en: 'We introduced [PlatoLM](https://github.com/FreedomIntelligence/ReaLM) and the Chinese medical benchmark [CMB](https://github.com/FreedomIntelligence/CMB).'
+  zh: '发布 [PlatoLM](https://github.com/FreedomIntelligence/ReaLM) 和中文医学评测基准 [CMB](https://github.com/FreedomIntelligence/CMB)。'
 - month: "2023-06"
-  en: 'Our <a href="https://github.com/FreedomIntelligence/GrammarGPT">GrammarGPT</a> team placed third in the NLPCC Chinese grammatical error correction task.'
-  zh: '<a href="https://github.com/FreedomIntelligence/GrammarGPT">GrammarGPT</a> 获 NLPCC 中文语法纠错赛道第三名。'
+  en: 'Our [GrammarGPT](https://github.com/FreedomIntelligence/GrammarGPT) team placed third in the NLPCC Chinese grammatical error correction task.'
+  zh: '[GrammarGPT](https://github.com/FreedomIntelligence/GrammarGPT) 获 NLPCC 中文语法纠错赛道第三名。'
 - month: "2023-05"
-  en: 'We released <a href="https://github.com/FreedomIntelligence/HuatuoGPT">HuatuoGPT</a> for medical dialogue.'
-  zh: '发布医疗对话模型 <a href="https://github.com/FreedomIntelligence/HuatuoGPT">HuatuoGPT</a>。'
+  en: 'We released [HuatuoGPT](https://github.com/FreedomIntelligence/HuatuoGPT) for medical dialogue.'
+  zh: '发布医疗对话模型 [HuatuoGPT](https://github.com/FreedomIntelligence/HuatuoGPT)。'
 - month: "2023-04"
-  en: 'We released <a href="https://github.com/FreedomIntelligence/LLMZoo">Phoenix</a>, a multilingual language model.'
-  zh: '发布多语言大模型 <a href="https://github.com/FreedomIntelligence/LLMZoo">Phoenix</a>。'
+  en: 'We released [Phoenix](https://github.com/FreedomIntelligence/LLMZoo), a multilingual language model.'
+  zh: '发布多语言大模型 [Phoenix](https://github.com/FreedomIntelligence/LLMZoo)。'
 - month: "2023-01"
   en: 'Our team won first prize in the CAIL 2022 summarization track.'
   zh: '团队获 CAIL 2022 涉法舆情摘要赛道第一名。'

@@ -1,5 +1,1 @@
-{% if zh %}
-<p>中国计算机学会（CCF）自然语言处理专业委员会执行委员、语音对话与听觉专业委员会（TCSDAP）委员。</p>
-{% else %}
-<p>I serve on the executive committee of CCF NLP and am a member of the CCF Technical Committee on Speech Dialogue and Auditory Processing (TCSDAP).</p>
-{% endif %}
+{{ site.data.services.committees[lang] | markdownify }}
