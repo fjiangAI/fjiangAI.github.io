@@ -1,0 +1,27 @@
+- title: {en: Speech & Dialogue, zh: 语音与对话智能}
+  text:
+    en: We study how speech models convey emotion and how dialogue systems decide when to ask for clarification.
+    zh: 研究语音模型如何通过语调和节奏传达情感，以及对话系统何时需要主动追问。
+  icon: "M3 20h4m4-8v16m6-23v30m6-25v20m6-16v12m6-18v24m6-16v8"
+  projects:
+    S2S-Arena: https://aclanthology.org/2026.acl-long.1615/
+    PIR: https://github.com/SUAT-AIRI/Proactive-Interactive-R1
+    CATCH: https://github.com/SUAT-AIRI/CATCH
+- title: {en: Personalization & Memory, zh: 个性化与长期记忆}
+  text:
+    en: We build user simulators and test how well models learn from feedback and past interactions across tasks.
+    zh: 构建用户模拟器，研究模型如何从对话反馈和跨场景的行为记录中学习用户偏好。
+  icon: "M19 5a14 14 0 1 0 .01 28A14 14 0 0 0 19 5m10 3a14 14 0 1 0 .01 28A14 14 0 0 0 29 8M24 19v4"
+  projects:
+    LUNAR: https://arxiv.org/abs/2608.05246
+    PlatoLM: https://github.com/FreedomIntelligence/ReaLM
+    USP: https://github.com/wangkevin02/USP
+- title: {en: AI for Science & Health, zh: 科学与医疗大模型}
+  text:
+    en: We evaluate medical knowledge and study how models use biological evidence to identify cell types.
+    zh: 评估大模型的医学知识与推理能力，探索如何利用生物学证据识别细胞类型。
+  icon: "M10 4a5 5 0 1 0 .01 10A5 5 0 0 0 10 4m26 0a5 5 0 1 0 .01 10A5 5 0 0 0 36 4M23 23a7 7 0 1 0 .01 14A7 7 0 0 0 23 23M13 13l6 10m14-10-6 10M15 9h16"
+  projects:
+    SC-Arena: https://github.com/SUAT-AIRI/SC-Arena
+    GATHER: https://github.com/SUAT-AIRI/GATHER
+    HuatuoGPT: https://github.com/FreedomIntelligence/HuatuoGPT

@@ -1,16 +1,9 @@
 ---
-layout: archive
-title: "Publications"
+layout: academic
+title: "Feng Jiang · Publications"
 permalink: /publications/
-author_profile: true
+lang: en
+section: papers
+alternate: /zh/publications/
 ---
-
-{% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
-
-{% include base_path %}
-
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+{% include profile-papers.html %}
