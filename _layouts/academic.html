@@ -1,0 +1,37 @@
+---
+---
+{% assign zh = false %}{% assign home = '/' | relative_url %}
+{% if page.lang == 'zh' %}{% assign zh = true %}{% assign home = '/zh/' | relative_url %}{% endif %}
+<!doctype html>
+<html lang="{% if zh %}zh-CN{% else %}en{% endif %}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>{{ page.title | escape }}</title>
+  <meta name="description" content="{% if zh %}蒋峰，深圳理工大学人工智能研究院特聘副教授、博士生导师、硕士生导师。研究以人为中心的对话智能、个性化大模型与 AI for Science。{% else %}Feng Jiang, Associate Professor at Shenzhen University of Advanced Technology. Research in human-centered dialogue, speech, personalization and AI for science.{% endif %}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" hreflang="{{ page.lang }}" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" hreflang="{% if zh %}en{% else %}zh{% endif %}" href="{{ page.alternate | absolute_url }}">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:image" content="{{ '/images/profile.png' | absolute_url }}">
+  <link rel="icon" href="{{ '/images/signal.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
+</head>
+<body id="top">
+  <a href="#main" class="skip">{% if zh %}跳至正文{% else %}Skip to content{% endif %}</a>
+  <header class="wrap bar">
+    <a class="brand" href="{{ home }}"><img src="{{ '/images/signal.svg' | relative_url }}" width="36" height="36" alt="">Feng Jiang</a>
+    <nav aria-label="{% if zh %}主导航{% else %}Main{% endif %}">
+      <a href="{{ home }}"{% if page.section == 'home' %} aria-current="page"{% endif %}>{% if zh %}首页{% else %}Home{% endif %}</a>
+      <a href="{{ home }}#research">{% if zh %}研究{% else %}Research{% endif %}</a>
+      <a href="{{ home }}publications/"{% if page.section == 'papers' %} aria-current="page"{% endif %}>{% if zh %}论文{% else %}Publications{% endif %}</a>
+      <a href="{{ home }}cv/"{% if page.section == 'cv' %} aria-current="page"{% endif %}>{% if zh %}简历{% else %}CV{% endif %}</a>
+      <a href="{{ home }}#join">{% if zh %}招生{% else %}Join Us{% endif %}</a>
+    </nav>
+    <a class="language" href="{{ page.alternate | relative_url }}" lang="{% if zh %}en{% else %}zh{% endif %}"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>{% if zh %}English{% else %}中文{% endif %}</a>
+  </header>
+  <main id="main">{{ content }}</main>
+  <footer class="wrap"><span>© {{ site.time | date: '%Y' }} Feng Jiang · {% if zh %}深圳理工大学{% else %}SUAT{% endif %}</span><a href="#top">{% if zh %}返回顶部{% else %}Back to top{% endif %} ↑</a></footer>
+</body>
+</html>

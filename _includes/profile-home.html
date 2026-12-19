@@ -1,0 +1,81 @@
+{% assign zh = false %}{% assign home = '/' | relative_url %}
+{% if page.lang == 'zh' %}{% assign zh = true %}{% assign home = '/zh/' | relative_url %}{% endif %}
+<div class="hero">
+  <div class="wrap intro">
+    <div class="identity">
+      <h1>{% if zh %}蒋峰 <span>Feng Jiang</span>{% else %}Feng Jiang <span lang="zh">蒋峰</span>{% endif %}</h1>
+      <p class="role">{% if zh %}特聘副教授<span class="dot"> · </span><span class="degree">博士生导师、硕士生导师</span>{% else %}Associate Professor<span class="dot"> · </span><span class="degree">PhD &amp; Master’s Supervisor</span>{% endif %}</p>
+      <a class="affiliation" href="https://airi.suat-sz.edu.cn/info/1134/1376.htm">{% if zh %}深圳理工大学人工智能研究院 · 大模型研究中心{% else %}Artificial Intelligence Research Institute<br>Shenzhen University of Advanced Technology{% endif %}&nbsp;↗</a>
+    </div>
+    <div class="portrait" aria-hidden="true">
+      <img src="{{ '/images/profile.png' | relative_url }}" alt="" width="237" height="332" fetchpriority="high">
+    </div>
+    <div class="bio">
+      {% if zh %}
+      <p>我研究以人为中心的对话智能与终身学习系统。人说话时，语气里藏着哪些文字表达不出的信息？当需求还不明确时，模型该如何追问？我也关注模型如何利用长期记忆，适应不同用户的偏好。</p>
+      {% else %}
+      <p>I study human-centered dialogue and lifelong AI systems. How can a model pick up on tone of voice, ask a useful follow-up question, and remember what matters to someone across conversations?</p>
+      {% endif %}
+      <div class="contacts">
+        <a href="mailto:{{ site.author.email }}"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>{{ site.author.email }}</a>
+        <a href="{{ site.author.googlescholar | escape }}"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m1 9 11-6 11 6-11 6zM5 11v6q7 6 14 0v-6m3-2v8"/></svg>Google Scholar</a>
+        <a href="https://github.com/{{ site.author.github }}"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 22v-3c-4 1-4-2-6-3m12 6v-4q0-1-1-2c4-.5 7-2 7-7q0-2-2-4l-.1-3-4 1.5a13 13 0 0 0-6 0L5 2v3Q3 7 3 9c0 5 3 6.5 7 7q-1 1-1 2v2"/></svg>GitHub</a>
+        <a href="{{ home }}cv/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h6"/></svg>{% if zh %}个人简历{% else %}CV{% endif %}</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="wrap">
+  <div class="updates">
+    <section id="news">
+      <h2>{% if zh %}近期动态{% else %}Latest News{% endif %}</h2>
+      <ul class="news">
+        {% for event in site.data.updates limit:4 %}
+        <li><time datetime="{{ event.month }}">{% if zh %}{{ event.month | replace: '-', '.' }}{% else %}{{ event.month | append: '-01' | date: '%b %Y' }}{% endif %}</time><div>{{ event[page.lang] }}</div></li>
+        {% endfor %}
+      </ul>
+      <details>
+        <summary>{% if zh %}往期动态{% else %}Earlier news{% endif %}</summary>
+        <ul class="news">{% for event in site.data.updates offset:4 %}<li><time datetime="{{ event.month }}">{{ event.month | replace: '-', '.' }}</time><div>{{ event[page.lang] }}</div></li>{% endfor %}</ul>
+      </details>
+    </section>
+    <aside id="join">
+      <h2>{% if zh %}加入我们{% else %}Join Our Group{% endif %}</h2>
+      {% if zh %}<p>欢迎有意攻读博士、硕士学位的同学（含推免生），以及博士后、研究助理和访问学生来信交流。</p><p>来信时可以聊聊你想解决的研究问题，以及你做过的相关工作。</p>
+      {% else %}<p>I welcome inquiries from prospective PhD and master’s students (including <span lang="zh">推免</span> applicants), postdocs, research assistants and visiting students.</p><p>Tell me about a question you’d like to explore and any related work you’ve done.</p>{% endif %}
+      <a class="cta" href="mailto:{{ site.author.email }}?subject=Research%20opportunities%20at%20SUAT">{% if zh %}邮件联系{% else %}Email me{% endif %} <span aria-hidden="true">↗</span></a>
+    </aside>
+  </div>
+  <section class="block" id="research">
+    <h2>{% if zh %}研究方向{% else %}Research{% endif %}</h2>
+    <div class="topics">
+      {% for area in site.data.topics %}
+      <article>
+        <svg viewBox="0 0 48 40" width="48" height="40" aria-hidden="true"><path d="{{ area.icon }}"/></svg>
+        <h3>{{ area.title[page.lang] }}</h3>
+        <p>{{ area.text[page.lang] }}</p>
+        <div class="links">{% for project in area.projects %}<a href="{{ project[1] }}">{{ project[0] }} ↗</a>{% endfor %}</div>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  <section class="block" id="publications">
+    <div class="line"><h2>{% if zh %}代表论文{% else %}Selected Publications{% endif %}</h2><a href="{{ home }}publications/">{% if zh %}更多论文{% else %}More papers{% endif %} →</a></div>
+    {% for item in site.data.papers %}{% if item.featured %}{% include paper-row.html %}{% endif %}{% endfor %}
+  </section>
+  <div class="block columns">
+    <section>
+      <h2>{% if zh %}学术经历{% else %}Background{% endif %}</h2>
+      {% if zh %}<p>我于 2022 年获苏州大学博士学位，随后在香港中文大学（深圳）数据科学学院与李海洲教授、王本友教授合作开展博士后研究。2025 年 2 月加入深圳理工大学，与<a href="https://airi.suat-sz.edu.cn/info/1037/1094.htm">杨敏教授</a>合作。</p>
+      {% else %}<p>I joined SUAT in February 2025 and work closely with <a href="https://airi.suat-sz.edu.cn/info/1037/1094.htm">Prof. Min Yang</a>. After my PhD at Soochow University, I worked with Prof. Haizhou Li and Prof. Benyou Wang as a postdoctoral fellow at The Chinese University of Hong Kong, Shenzhen.</p>{% endif %}
+      {% include committees.html %}
+      <a href="{{ home }}cv/">{% if zh %}完整简历{% else %}Curriculum vitae{% endif %} →</a>
+    </section>
+    <section class="resources">
+      <h2>{% if zh %}给学生的资源{% else %}For Students{% endif %}</h2>
+      <a href="https://docs.qq.com/slide/DUnRncXZBbmF0eENs">{% if zh %}研究生核心能力培养指南{% else %}Core skills for graduate students (中文){% endif %} ↗</a>
+      <a href="https://blog.csdn.net/qq_35082030/category_12959319.html">{% if zh %}如何撰写 ACL 系列会议论文{% else %}Writing an ACL paper (中文){% endif %} ↗</a>
+      <a href="https://fjiang.blog.csdn.net/">{% if zh %}我的 CSDN 博客{% else %}CSDN blog{% endif %} ↗</a>
+    </section>
+  </div>
+</div>

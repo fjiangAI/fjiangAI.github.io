@@ -1,0 +1,16 @@
+{% assign zh = false %}{% if page.lang == 'zh' %}{% assign zh = true %}{% endif %}
+<div class="wrap inner">
+  <h1>{% if zh %}学术论文{% else %}Publications{% endif %}</h1>
+  <p>{% if zh %}下列为部分论文，更多成果见{% else %}For a broader list, see{% endif %}
+    <a href="{{ site.author.googlescholar | escape }}">Google Scholar ↗</a> · <a href="https://aclanthology.org/people/feng-jiang/">ACL Anthology ↗</a>
+  </p>
+  <p class="legend">{% if zh %}* 通讯作者　# 共同第一作者{% else %}* Corresponding author &nbsp; # Equal contribution{% endif %}</p>
+  {% assign groups = site.data.papers | group_by: 'year' %}
+  <nav class="years" aria-label="{% if zh %}按年份浏览{% else %}Browse by year{% endif %}">{% for group in groups %}<a href="#y{{ group.name }}">{{ group.name }}</a>{% endfor %}</nav>
+  {% for group in groups %}
+  <section id="y{{ group.name }}">
+    <h2>{{ group.name }}</h2>
+    {% for item in group.items %}{% include paper-row.html %}{% endfor %}
+  </section>
+  {% endfor %}
+</div>

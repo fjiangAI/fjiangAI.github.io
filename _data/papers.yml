@@ -1,0 +1,191 @@
+# Keep newest first. Set featured: true to show an entry on the homepage.
+- year: 2027
+  venue: "AAAI"
+  accepted: true
+  title: "LUNAR: Benchmarking Personalized Large Language Models on Universal User Behavior Logs"
+  authors: "Jiahao Zhang, Yongzhi Tong, Zelin Fu, Pengde Zhao, Yanmei Jiang, Feng Jiang*"
+  url: "https://arxiv.org/abs/2608.05246"
+  featured: true
+
+- year: 2026
+  venue: "ACL"
+  title: "S2S-Arena: Evaluating Paralinguistic Instruction Following in Speech-to-Speech Models"
+  authors: "Feng Jiang, Zhiyu Lin, Yiyang Liu, Liumeng Xue, Fan Bu, Yuhao Du, Xiangying Chen, Benyou Wang, Haizhou Li"
+  url: "https://aclanthology.org/2026.acl-long.1615/"
+  featured: true
+
+- year: 2026
+  venue: "ACL"
+  title: "Reasoning While Asking: Transforming Reasoning Large Language Models from Passive Solvers to Proactive Inquirers"
+  authors: "Xin Chen#, Feng Jiang#, Yiqian Zhang, Hardy Chen, Shuo Yan, Wenya Xie, Min Yang*, Shujian Huang*"
+  url: "https://aclanthology.org/2026.acl-long.1619/"
+  code: "https://github.com/SUAT-AIRI/Proactive-Interactive-R1"
+  featured: true
+
+- year: 2026
+  venue: "SIGIR"
+  title: "GATHER: Convergence-Centric Hyper-Entity Retrieval for Zero-Shot Cell-Type Annotation"
+  authors: "Zhonghui Zhang, Feng Jiang*, Shaowei Qin, Jiahao Zhao, Min Yang*"
+  url: "https://doi.org/10.1145/3805712.3809935"
+  code: "https://github.com/SUAT-AIRI/GATHER"
+  featured: true
+
+- year: 2026
+  venue: "ICLR"
+  title: "SC-Arena: A Natural Language Benchmark for Single-Cell Reasoning with Knowledge-Augmented Evaluation"
+  authors: "Jiahao Zhao, Feng Jiang*, Shaowei Qin, Zhonghui Zhang, Junhao Liu, Guibing Guo*, Hamid Alinejad-Rokny, Min Yang*"
+  url: "https://openreview.net/forum?id=5RcoUe1tA1"
+  code: "https://github.com/SUAT-AIRI/SC-Arena"
+  featured: true
+
+- year: 2026
+  venue: "AAAI"
+  title: "CATCH: A Controllable Theme Detection Framework with Contextualized Clustering and Hierarchical Generation"
+  authors: "Rui Ke, Jiahui Xu, Shenghao Yang, Kuang Wang, Feng Jiang*, Haizhou Li"
+  url: "https://ojs.aaai.org/index.php/AAAI/article/view/40406"
+  code: "https://github.com/SUAT-AIRI/CATCH"
+
+- year: 2026
+  venue: "Findings of ACL"
+  title: "MeasHalu: Mitigation of Scientific Measurement Hallucinations for Large Language Models with Enhanced Reasoning"
+  authors: "Ruijun Huang, Zhiqiao Kang, Yuxuan Zhu, Junxiong Li, Jiahao Zhao, Minghuan Tan, Feng Jiang, Min Yang"
+  url: "https://aclanthology.org/2026.findings-acl.1386/"
+
+- year: 2025
+  venue: "IEEE TASLP"
+  title: "Unsupervised Mutual Learning of Discourse Parsing and Topic Segmentation in Dialogue"
+  authors: "Jiahui Xu, Feng Jiang*, Anningzhe Gao, Luis Fernando D'Haro, Haizhou Li*"
+  url: "https://doi.org/10.1109/TASLPRO.2025.3623884"
+  code: "https://github.com/Jeff-Sue/URT"
+
+- year: 2025
+  venue: "ACL"
+  title: "Know You First and Be You Better: Modeling Human-Like User Simulators via Implicit Profiles"
+  authors: "Kuang Wang, Xianfei Li, Shenghao Yang, Li Zhou, Feng Jiang*, Haizhou Li"
+  url: "https://aclanthology.org/2025.acl-long.1025/"
+  code: "https://github.com/wangkevin02/USP"
+
+- year: 2025
+  venue: "AAAI"
+  title: "Aligning Language Models Using Follow-up Likelihood as Reward Signal"
+  authors: "Chen Zhang, Dading Chong, Feng Jiang*, Chengguang Tang, Anningzhe Gao, Guohua Tang, Haizhou Li"
+  url: "https://arxiv.org/abs/2409.13948"
+
+- year: 2025
+  venue: "The Web Conference"
+  title: "Beyond Binary: Towards Fine-Grained LLM-Generated Text Detection via Role Recognition and Involvement Measurement"
+  authors: "Zihao Cheng, Li Zhou, Feng Jiang, Benyou Wang, Haizhou Li"
+  url: "https://arxiv.org/abs/2410.14259"
+
+- year: 2025
+  venue: "NAACL"
+  title: "Take the essence and discard the dross: A Rethinking on Data Selection for Fine-Tuning Large Language Models"
+  authors: "Ziche Liu, Rui Ke, Yajiao Liu, Feng Jiang*, Haizhou Li"
+  url: "https://aclanthology.org/2025.naacl-long.336/"
+
+- year: 2024
+  venue: "ACL"
+  title: "PlatoLM: Teaching LLMs in Multi-Round Dialogue via a User Simulator"
+  authors: "Chuyi Kong, Yaxin Fan, Xiang Wan, Feng Jiang*, Benyou Wang"
+  url: "https://aclanthology.org/2024.acl-long.424/"
+  code: "https://github.com/FreedomIntelligence/ReaLM"
+
+- year: 2024
+  venue: "LREC-COLING"
+  title: "Advancing Topic Segmentation and Outline Generation in Chinese Texts: The Paragraph-level Topic Representation, Corpus, and Benchmark"
+  authors: "Feng Jiang, Weihao Liu, Xiaomin Chu, Peifeng Li, Qiaoming Zhu, Haizhou Li"
+  url: "https://aclanthology.org/2024.lrec-main.44/"
+  code: "https://github.com/fjiangAI/CPTS"
+
+- year: 2024
+  venue: "LREC-COLING"
+  title: "Uncovering the Potential of ChatGPT for Discourse Analysis in Dialogue: An Empirical Study"
+  authors: "Yaxin Fan, Feng Jiang*, Peifeng Li, Haizhou Li"
+  url: "https://aclanthology.org/2024.lrec-main.1477/"
+  code: "https://github.com/yxfanSuda/GPTforDDA"
+
+- year: 2024
+  venue: "Findings of EMNLP"
+  title: "TS-Align: A Teacher-Student Collaborative Framework for Scalable Iterative Finetuning of Large Language Models"
+  authors: "Chen Zhang, Chengguang Tang, Dading Chong, Ke Shi, Guohua Tang, Feng Jiang*, Haizhou Li"
+  url: "https://aclanthology.org/2024.findings-emnlp.521/"
+
+- year: 2024
+  venue: "NAACL"
+  title: "CMB: A Comprehensive Medical Benchmark in Chinese"
+  authors: "Xidong Wang, Guiming Hardy Chen, Dingjie Song, Zhiyi Zhang, Zhihong Chen, Qingying Xiao, Feng Jiang, Jianquan Li, Xiang Wan, Benyou Wang, Haizhou Li"
+  url: "https://aclanthology.org/2024.naacl-long.343/"
+  code: "https://github.com/FreedomIntelligence/CMB"
+
+- year: 2023
+  venue: "软件学报"
+  title: "英汉篇章结构分析研究综述"
+  authors: "蒋峰, 范亚鑫, 褚晓敏, 李培峰, 朱巧明"
+
+- year: 2023
+  venue: "EMNLP"
+  title: "Improving Dialogue Discourse Parsing via Reply-to Structures of Addressee Recognition"
+  authors: "Yaxin Fan, Feng Jiang, Peifeng Li, Fang Kong, and Qiaoming Zhu"
+  url: "https://aclanthology.org/2023.emnlp-main.526/"
+
+- year: 2023
+  venue: "NLPCC"
+  title: "GrammarGPT: Exploring Open-Source LLMs for Native Chinese Grammatical Error Correction with Supervised Fine-Tuning"
+  authors: "Yaxin Fan, Feng Jiang*, Peifeng Li, Haizhou Li"
+  url: "https://arxiv.org/abs/2307.13923"
+  code: "https://github.com/FreedomIntelligence/GrammarGPT"
+
+- year: 2023
+  venue: "APSIPA TSIP"
+  title: "Is ChatGPT Involved in Texts? Measure the Polish Ratio to Detect ChatGPT-Generated Text"
+  authors: "Lingyi Yang, Feng Jiang*, Haizhou Li"
+  url: "https://arxiv.org/abs/2307.11380"
+  code: "https://github.com/FreedomIntelligence/ChatGPT-Detection-PR-HPPT"
+
+- year: 2023
+  venue: "Findings of EMNLP"
+  title: "HuatuoGPT, Towards Taming Language Model to Be a Doctor"
+  authors: "Hongbo Zhang#, Junying Chen#, Feng Jiang#, Fei Yu, Zhihong Chen, Guiming Chen, Jianquan Li, Xiangbo Wu, Zhiyi Zhang, Qingying Xiao, Xiang Wan, Benyou Wang, Haizhou Li"
+  url: "https://aclanthology.org/2023.findings-emnlp.725/"
+  code: "https://github.com/FreedomIntelligence/HuatuoGPT"
+
+- year: 2022
+  venue: "COLING"
+  title: "Automated Chinese Essay Scoring from Multiple Traits"
+  authors: "Yaqiong He, Feng Jiang, Xiaomin Chu, Peifeng Li"
+  url: "https://aclanthology.org/2022.coling-1.266/"
+
+- year: 2022
+  venue: "NLPCC · Best Student Paper"
+  title: "Adversarial Fine-grained Fact Graph for Factuality-oriented Abstractive Summarization"
+  authors: "Zhiguang Gao, Feng Jiang, Xiaomin Chu, Peifeng Li"
+
+- year: 2021
+  venue: "AAAI"
+  title: "Hierarchical Macro Discourse Parsing Based on Topic Segmentation"
+  authors: "Feng Jiang, Yaxin Fan, Xiaomin Chu, Peifeng Li, Qiaoming Zhu, Fang Kong"
+  url: "https://ojs.aaai.org/index.php/AAAI/article/view/17554"
+
+- year: 2021
+  venue: "EMNLP"
+  title: "Not Just Classification: Recognizing Implicit Discourse Relation on Joint Modeling of Classification and Generation"
+  authors: "Feng Jiang, Yaxin Fan, Xiaomin Chu, Peifeng Li, Qiaoming Zhu"
+  url: "https://aclanthology.org/2021.emnlp-main.187/"
+
+- year: 2020
+  venue: "COLING"
+  title: "Chinese Paragraph-level Discourse Parsing with Global Backward and Local Reverse Reading"
+  authors: "Feng Jiang, Xiaomin Chu, Peifeng Li, Fang Kong, Qiaoming Zhu"
+  url: "https://aclanthology.org/2020.coling-main.506/"
+
+- year: 2018
+  venue: "COLING"
+  title: "MCDTB: A Macro-level Chinese Discourse TreeBank"
+  authors: "Feng Jiang, Sheng Xu, Xiaomin Chu, Peifeng Li, Qiaoming Zhu, Guodong Zhou"
+  url: "https://aclanthology.org/C18-1296/"
+
+- year: 2018
+  venue: "COLING · Best Paper Honorable Mention"
+  title: "Joint Modeling of Structure Identification and Nuclearity Recognition in Macro Chinese Discourse Treebank"
+  authors: "Xiaomin Chu, Feng Jiang, Yi Zhou, Guodong Zhou, Qiaoming Zhu"
+  url: "https://aclanthology.org/C18-1045/"
